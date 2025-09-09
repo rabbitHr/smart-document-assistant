@@ -445,3 +445,4 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Welcome to the future of document intelligence! 🤖✨**
 # smart-document-assistant
+# smart-document-assistant
