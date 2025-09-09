@@ -1,0 +1,131 @@
+/* Upload Area Styling */
+.upload-section {
+    background: var(--lumo-contrast-5pct);
+    border-radius: var(--lumo-border-radius-l);
+    margin-bottom: var(--lumo-space-l);
+}
+
+.upload-section h3 {
+    color: var(--lumo-primary-text-color);
+    margin-bottom: var(--lumo-space-s);
+}
+
+vaadin-upload {
+    --lumo-primary-color: var(--lumo-success-color);
+}
+
+vaadin-upload::part(drop-label) {
+    border: 2px dashed var(--lumo-contrast-30pct);
+    border-radius: var(--lumo-border-radius-m);
+    padding: var(--lumo-space-l);
+    background: var(--lumo-base-color);
+    transition: all 0.2s ease;
+}
+
+vaadin-upload::part(drop-label):hover {
+    border-color: var(--lumo-primary-color);
+    background: var(--lumo-primary-color-10pct);
+}
+
+/* Message Styling */
+.system-message {
+    background: var(--lumo-success-color-10pct);
+    border-left: 4px solid var(--lumo-success-color);
+    padding: var(--lumo-space-m);
+    border-radius: var(--lumo-border-radius-m);
+    margin: var(--lumo-space-s) 0;
+}
+
+.welcome-message {
+    background: var(--lumo-primary-color-10pct);
+    border-left: 4px solid var(--lumo-primary-color);
+    padding: var(--lumo-space-m);
+    border-radius: var(--lumo-border-radius-m);
+    margin: var(--lumo-space-s) 0;
+}
+
+/* Chat Controls */
+.chat-controls {
+    background: var(--lumo-contrast-5pct);
+    padding: var(--lumo-space-m);
+    border-radius: var(--lumo-border-radius-m);
+    margin-bottom: var(--lumo-space-m);
+}
+
+.chat-controls vaadin-button {
+    margin-right: var(--lumo-space-s);
+}
+
+/* Document Stats */
+.document-stats {
+    background: var(--lumo-contrast-10pct);
+    padding: var(--lumo-space-s) var(--lumo-space-m);
+    border-radius: var(--lumo-border-radius-s);
+    font-size: var(--lumo-font-size-s);
+    color: var(--lumo-secondary-text-color);
+    text-align: center;
+}
+
+.new-chat-button {
+    position: fixed;
+    top: 0;
+    inset-inline-end: 0;
+    margin: calc((var(--lumo-size-xl) - var(--lumo-size-m)) / 2);
+    z-index: 1;
+}
+
+vaadin-message {
+    gap: var(--lumo-space-m);
+}
+
+vaadin-message.you {
+    margin-inline-start: auto;
+    flex-direction: row-reverse;
+}
+
+vaadin-message.you::part(content) {
+    background-color: var(--lumo-contrast-5pct);
+    padding: var(--lumo-space-s) var(--lumo-space-m);
+    border-radius: var(--lumo-border-radius-l);
+}
+
+vaadin-message p:last-child {
+    margin-bottom: 0.5em;
+}
+
+vaadin-message > vaadin-avatar {
+    margin: 0;
+}
+
+@media (max-width: 40rem) {
+    vaadin-message > vaadin-avatar {
+        display: none;
+    }
+}
+
+vaadin-message-input vaadin-text-area[focused]::part(input-field) {
+    box-shadow: 0 0 0 var(--vaadin-focus-ring-width, 2px) var(--vaadin-focus-ring-color, var(--lumo-primary-color-50pct));
+}
+
+code {
+    font-size: 0.9em;
+    background: transparent;
+}
+
+p code {
+    font-weight: 600;
+}
+
+p code::before {
+    content: "`";
+}
+
+p code::after {
+    content: "`";
+}
+
+pre {
+    padding: 0.5em 0.75em;
+    line-height: 1.4;
+    background: var(--lumo-contrast-5pct);
+}

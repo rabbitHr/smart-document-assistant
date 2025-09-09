@@ -2,11 +2,11 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <!-- Project from https://start.vaadin.com/project/48735b23-3945-4941-9e9a-ada98b98975d -->
-    <groupId>com.vaadin.demo</groupId>
-    <artifactId>doc-chat</artifactId>
-    <name>doc-chat</name>
-    <version>1.0-SNAPSHOT</version>
+    <!-- Enterprise Document Intelligence Assistant -->
+    <groupId>com.intellidocs</groupId>
+    <artifactId>smart-document-assistant</artifactId>
+    <name>Smart Document Assistant</name>
+    <version>1.0.0</version>
     <packaging>jar</packaging>
 
     <properties>
@@ -94,6 +94,13 @@
             <groupId>dev.langchain4j</groupId>
             <artifactId>langchain4j-easy-rag</artifactId>
             <version>${langchain.version}</version>
+        </dependency>
+        
+        <!-- Environment variables loader for .env file -->
+        <dependency>
+            <groupId>io.github.cdimascio</groupId>
+            <artifactId>dotenv-java</artifactId>
+            <version>3.0.0</version>
         </dependency>
 
         <dependency>
